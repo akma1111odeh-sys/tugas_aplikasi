@@ -1,0 +1,14 @@
+{
+  "name": "local/finance-app",
+  "description": "Aplikasi pencatatan keuangan PHP native",
+  "type": "project",
+  "config": {
+    "cafile": "cacert.pem",
+    "process-timeout": 600
+  },
+  "require": {
+    "php": ">=7.4",
+    "phpoffice/phpspreadsheet": "^1.29",
+    "dompdf/dompdf": "^2.0"
+  }
+}
